@@ -3,9 +3,9 @@ tema: conversion tracking (GTM, GA4, Meta Pixel, server-side, consent/privacy)
 fecha: 2026-11-29
 fuentes_escaneadas: 5
 fuentes_caidas: 0
-novedades: 8
+novedades: 9
 relevancia_alta: 0
-tags: [Meta Pixel, consent/privacy, otros]
+tags: [consent/privacy, otros]
 ---
 
 # Novedades del sector — 2026-11-29
@@ -20,53 +20,58 @@ _Nada en esta categoria._
 
 ## Relevancia media (6)
 
-### Call forwarding numbers: tracking de llamadas desde anuncios
+### Call forwarding numbers en tracking: Google Forwarding vs. soluciones alternativas
 
-- **Fuente:** PPC Land · **Area:** Meta Pixel
-- **Implicacion:** Mecanismo de atribución de llamadas en campañas de ads (Google, Meta). Verificar que la implementación captura conversiones telefónicas en GA4 y pixel sin duplicar eventos.
+- **Fuente:** PPC Land · **Area:** otros
+- **Implicacion:** Los números de redireccionamiento (Google Forwarding) permiten atribuir llamadas a campañas específicas. Revisa si tus clientes con conversiones por llamada (retail, servicios, B2B) usan esta solución y la conectan correctamente con GA4/server-side para cerrar el loop de conversión.
 - **Enlace:** https://ppc.land/call-forwarding-number/
 
 ### California Invasion of Privacy Act: riesgo de class actions por pixels
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Ley de 1967 (no cambio nuevo) pero con aplicación moderna a pixels/chat tools con daños de $5k/violación. Revisar consentimiento y legitimidad legal de tracking en CA; riesgo de demandas colectivas.
+- **Implicacion:** Ley estatal de 1967 con daños de $5k/violación que ha convertido pixels de tracking y chat tools en objetivos de demandas colectivas. Revisar implementación de pixels (GA4, Meta) y herramientas de chat en sitios dirigidos a California para garantizar consentimiento explícito y minimizar exposición legal.
 - **Enlace:** https://ppc.land/california-invasion-of-privacy-act/
 
-### Account-default goal en Google Ads: bidding y reporting automático
+### Account-default goal en Google Ads: impacto en bidding y reporting
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Google Ads permite establecer un goal por defecto a nivel de cuenta que aplica a todas las campañas si no hay override. Revisar si tus cuentas cliente tienen configurado correctamente para evitar bidding sobre conversiones no deseadas.
+- **Implicacion:** Verificar si los clientes tienen account-default goals configurados que afecten bidding automático y atribución de conversiones. Revisar que no se estén usando goals genéricos que enmascaren el rendimiento real de campañas específicas.
 - **Enlace:** https://ppc.land/account-default-goal/
 
-### CNIL impone 38 multas por €302.8K: cookies sin consentimiento siguen siendo foco
+### CNIL aplica 38 sanciones por €302.8k: cookies sin consentimiento
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** La CNIL mantiene presión regulatoria sobre gestión de cookies (Francia, relevante para DACH/UE). Revisa implementaciones de Consent Mode y rechazo explícito de cookies; asegúrate de que el rechazo se respeta técnicamente sin cargar trackers.
+- **Implicacion:** Refuerza necesidad de auditar gestión de consentimiento en sitios DACH/ES/UK. Verificar que cookies se bloquean hasta consentimiento explícito y que rechazos se respetan.
 - **Enlace:** https://ppc.land/cnils-38-new-penalties-add-up-to-eur302-800-with-every-name-withheld/
 
 ### Francia: hospitales pueden usar IA sin consentimiento específico del paciente
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Afecta a clientes en Francia con datos de pacientes. Revisar si tratamiento de datos sanitarios en GA4/Meta requiere ajuste de consentimiento; grabaciones de voz/video sí necesitan consentimiento explícito. No es cambio de plataforma pero sí de compliance local.
+- **Implicacion:** Afecta si trabajas con clientes sanitarios FR que usan IA en datos de pacientes. Las grabaciones de voz/vídeo sí necesitan consentimiento explícito; datos reutilizados por vendors requieren aprobación escrita. Revisar mappeo de consent mode para FR healthcare.
 - **Enlace:** https://ppc.land/french-hospitals-need-no-specific-patient-consent-to-use-ai-cnil-and-has-say/
 
-### IAB propone segmentación por objetivos en video ads, no por edad demográfica
+### IAB propone segmentación por objetivos en video ads en lugar de demografía
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** La IAB busca reorientar la planificación de anuncios de video hacia objetivos comerciales en lugar de segmentos de edad tradicionales (25-54), requiriendo datos de TV inteligente e ID graphs. Revisar si tus implementaciones de tracking en video ads (GA4, Meta) necesitan ajustarse para capturar intent-based signals en lugar de solo datos demográficos.
-- **Deja obsoleto:** No hace obsoleta una práctica actual; es una propuesta de dirección futura que aún requiere adopción industria.
+- **Implicacion:** El IAB busca cambiar el modelo de planificación de anuncios de video hacia segmentación por objetivos de campaña usando datos de smart-TV e ID graphs. Monitorea esta propuesta; si se implementa, afectará estrategia de audience targeting en video y requisitos de consentimiento para datos de hogar.
 - **Enlace:** https://ppc.land/iab-wants-video-ads-planned-around-goals-not-adults-25-to-54/
 
-## Relevancia baja (2)
+## Relevancia baja (3)
+
+### Definición de conversion action en Google Ads
+
+- **Fuente:** PPC Land · **Area:** otros
+- **Implicacion:** Es un artículo definitorio sobre qué es una conversion action en Google Ads. Útil para onboarding/referencia, pero no implica cambios operacionales en implementaciones existentes.
+- **Enlace:** https://ppc.land/conversion-action/
 
 ### CNIL: autoridad francesa de protección de datos
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Referencia informativa sobre el regulador francés. No es un cambio de política sino una descripción de quién es CNIL. Relevante solo si operas en Francia o tienes clientes franceses; de lo contrario, es contexto general.
+- **Implicacion:** Referencia informativa sobre CNIL como regulador GDPR en Francia. No es un cambio de política o plataforma que requiera acción inmediata, pero útil para contexto de compliance en mercados DACH/EU.
 - **Enlace:** https://ppc.land/cnil/
 
 ### Open Measurement SDK: estándar IAB para señales de viewability
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Es un estándar de la industria para pasar datos de viewability a terceros, relevante si trabajas con video ads o CTV. No es un cambio de política que requiera acción inmediata en GTM/GA4/Pixel.
+- **Implicacion:** Es un estándar de la industria para medir viewability en video y CTV, no un cambio de plataforma. Relevante solo si implementas tracking de video ads en entornos app/CTV; en web con GA4/Meta Pixel estándar no requiere acción inmediata.
 - **Enlace:** https://ppc.land/open-measurement-sdk/
