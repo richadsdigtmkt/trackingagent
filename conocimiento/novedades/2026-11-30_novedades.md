@@ -5,7 +5,7 @@ fuentes_escaneadas: 5
 fuentes_caidas: 0
 novedades: 9
 relevancia_alta: 1
-tags: [GTM, consent/privacy, otros]
+tags: [GA4, consent/privacy, otros]
 ---
 
 # Novedades del sector — 2026-11-30
@@ -16,63 +16,61 @@ tags: [GTM, consent/privacy, otros]
 
 ## Relevancia alta (1)
 
-### Demanda a Royal Caribbean por tracking post-rechazo de cookies
+### Demanda contra Royal Caribbean por rastreo post-rechazo de cookies
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Sentencia sobre carga de píxeles antes de consentimiento obliga a revisar orden de ejecución de etiquetas (Meta, Google, TikTok). Implementar consent mode v2 con funcionalidad bloqueante real, no solo consentimiento cosmético.
-- **Deja obsoleto:** Implementaciones de Consent Mode v1 sin bloqueo previo a consentimiento; métodos que cargan píxeles en GT antes de verificar estado de consentimiento.
+- **Implicacion:** Caso legal que evidencia que cargar trackers ANTES del consentimiento (incluso si se rechazan) expone a sanciones. Revisar implementación de Consent Mode v2 y asegurar que Meta, Google, TikTok no se disparen hasta post-consentimiento explícito.
+- **Deja obsoleto:** Implementaciones que cargan píxeles/tags sin esperar consentimiento previo quedan legalmente insostenibles en DACH/España/UK.
 - **Enlace:** https://ppc.land/royal-caribbean-sued-for-tracking-website-visitors-who-rejected-cookies/
 
 ## Relevancia media (7)
 
-### ECPA (1986) ahora central en demandas contra pixel tracking
+### ECPA 1986: base legal para demandas contra pixel tracking
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Ley US antigua que prohíbe interceptación de datos está siendo usada en litigios contra tracking pixels. Monitorear si afecta implementaciones en clientes US, especialmente en consent mode y data collection practices.
+- **Implicacion:** Es contexto regulatorio para litigios de tracking en US, pero no cambia implementación técnica. Monitorear si afecta clientes con audiencias US o socios con exposición legal.
 - **Enlace:** https://ppc.land/electronic-communications-privacy-act/
 
-### Límites de retención de datos: GDPR vs plataformas (GA4, Google Ads 37m)
+### Límites de retención de datos: GDPR vs ventanas de plataforma
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Verificar que la retención configurada en GA4 y Google Ads cumple GDPR (storage limitation). Revisar si los 37 meses de Google Ads se alinean con tu política de retención declarada en privacidad.
+- **Implicacion:** Conocer que GA4 y Google Ads retienen datos 37 meses máximo y que GDPR impone limites adicionales es crítico para compliance. Revisar políticas de retención en implementaciones actuales y documentar ciclos de eliminación.
 - **Enlace:** https://ppc.land/data-retention/
 
-### Google Ads: Conversiones con datos de carrito disponibles
+### Google Ads: Conversions with Cart Data para tracking de productos
 
-- **Fuente:** PPC Land · **Area:** GTM
-- **Implicacion:** Permite enviar items, precios y cantidades en conversiones de compra a Google Ads. Revisar si GTM/server-side ya envía estos datos estructurados o si requiere configuración adicional en el píxel.
+- **Fuente:** PPC Land · **Area:** GA4
+- **Implicacion:** Feature nativo de Google Ads que enriquece eventos de compra con detalles de items, precios y cantidades. Implementable vía GTM/GA4 si ya tienes ecommerce tracking; revisa si tus conversiones actuales incluyen esta información y si compensa el setup adicional.
 - **Enlace:** https://ppc.land/conversions-with-cart-data/
 
-### Meta podría enfrentar prohibición en Holanda si las gafas con cámara no cumplen privacidad
+### Meta podría enfrentar prohibición en Holanda si no resuelve privacidad de Ray-Bans
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Sentencia esperada en Holanda (dic 2024) sobre consentimiento de terceros en gafas Meta Ray-Ban. Monitorear para ajustar estrategia de tracking en EU si se impone restricción; afecta principalmente si cliente opera en Benelux o depende de datos de video/contexto.
+- **Implicacion:** Sentencia esperada en diciembre sobre grabación de terceros sin consentimiento en gafas Meta. Monitorear el fallo para anticipar restricciones en DACH/UK sobre tracking visual y consentimiento de bystanders.
 - **Enlace:** https://ppc.land/meta-faces-dutch-sales-ban-if-it-says-camera-glasses-cant-meet-privacy-law/
 
-### CNIL recaba datos sobre impacto de regla anti-tracking de email (FR)
+### CNIL solicita datos sobre impacto de regla de tracking de email
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Francia está evaluando el impacto real de su norma de tracking de email (implementada hace 7 meses). Debes monitorizar si CNIL publica resultados o ajusta la regla; afecta directamente a campañas de email con pixel tracking en mercado francés.
+- **Implicacion:** Francia (CNIL) recopila métricas de impacto de su norma de tracking de email a través de reportes vencimiento 3 dic. Conviene monitorear si esto genera cambios normativos que afecten implementaciones de tracking en DACH/ES/UK.
 - **Enlace:** https://ppc.land/seven-months-into-its-email-tracking-rule-cnil-asks-marketers-what-it-cost/
 
-### AccuWeather demandado por rastrear tras rechazo de cookies
+### AccuWeather demandada por rastrear tras rechazar cookies
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Sentencia potencial de $10k/visitante por tags que se disparan post-rechazo. Revisa que tu Consent Mode (GTM) bloquee effectivamente pixels de Trade Desk, Yahoo, Google y Comscore tras Reject All; valida en DevTools que no se envíen datos.
-- **Deja obsoleto:** Implementaciones de Consent Mode sin bloqueo de scripts third-party post-rechazo quedan expuestas legalmente.
+- **Implicacion:** Sentencia sobre banner roto que sigue rastreando después de Reject All expone riesgo legal real. Revisar que tus implementaciones de consent mode y pixel firing respeten decisiones de usuario en GTM/GA4/Meta.
 - **Enlace:** https://ppc.land/accuweather-faces-lawsuit-claiming-it-tracked-visitors-who-rejected-cookies/
 
-### Regulador australiano multa por emails a clientes históricos sin consentimiento
+### Australia multa por emails a clientes antiguos: límite de retención de consentimiento
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Señal sobre límites de retargeting/win-back: contactar exclientes sin re-consentimiento explícito (13 años después) viola normativas de spam. Revisar políticas de re-engagement en DACH/UK: consentimiento histórico no es indefinido; documentar ventanas de validez.
-- **Deja obsoleto:** La práctica de usar listas de exclientes como 'abandonados' sin re-consentimiento reciente es riesgosa en jurisdicciones con GDPR/PECR equivalentes.
+- **Implicacion:** Aclaración regulatoria sobre cuánto tiempo es válido un consentimiento histórico para contactar (el caso sugiere >13 años es excesivo). Revisar políticas de retención de datos y ventanas de recontacto en Australia; aplicable indirectamente a DACH/UK si opera allí.
 - **Enlace:** https://ppc.land/australian-regulator-fines-spintel-653-400-for-spamming-former-customers/
 
 ## Relevancia baja (1)
 
-### Conversion annotations: etiquetas de Google Shopping basadas en datos de ventas
+### Google Shopping: etiquetas de anotación de conversiones
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Feature cosmético de Google Shopping que mejora visibilidad de productos populares. No afecta implementación de tracking ni consent mode; revisar si aplica a cuentas de e-commerce con historial de ventas suficiente.
+- **Implicacion:** Feature cosmética de Google Shopping que enriquece el anuncio con señales de popularidad (1K+ compraron recientemente). No afecta implementación de tracking ni consent mode; es un añadido visual opcional en merchant feed.
 - **Enlace:** https://ppc.land/conversion-annotations/
