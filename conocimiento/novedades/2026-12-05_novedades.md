@@ -20,48 +20,47 @@ _Nada en esta categoria._
 
 ## Relevancia media (3)
 
-### Privacidad sanitaria en Iberoamérica: consentimiento insuficiente para datos de salud
+### Iberoamérica: consentimiento no valida datos de salud; test de interés legítimo
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Nuevo modelo de privacidad iberoamericano restringe uso de datos sanitarios incluso con consentimiento; requiere test de 3 partes y derecho de objeción a IA. Monitorear adopción legislativa en DACH/España/UK indirectamente si clientes operan en Iberoamérica o transfieren datos.
-- **Deja obsoleto:** No aplica cambio inmediato en DACH/España/UK, pero anticipar alineación futura con restricciones de datos sensibles.
+- **Implicacion:** Seguir evolución regulatoria en LATAM que afecta si operas en esos mercados. Si tienes clientes españoles con datos de salud, esta tendencia puede anticipar cambios en normativa europea.
 - **Enlace:** https://ppc.land/consent-no-longer-unlocks-health-data-under-ibero-american-privacy-model/
 
-### 39% de anunciantes pierden datos de búsqueda por expansión de AI chat
+### 39% de anunciantes pierden datos de búsqueda por expansión de chatbots IA
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Afecta principalmente a mercados US, pero señala riesgo estructural en atribución de conversiones cuando AI interactúa en el journey de compra. Revisar estrategia de tracking en canales donde AI chat es intermediario (no aplica urgentemente a DACH/UK aún, pero monitorear).
+- **Implicacion:** El tráfico hacia chatbots IA reduce visibilidad en datos de query y conversiones en paid search. Revisar attribution models y considerar server-side tracking para capturar conversiones que escape GA4/Meta en canales AI.
 - **Enlace:** https://ppc.land/39-of-advertisers-lose-search-query-data-as-ai-chat-spreads-iab-finds/
 
-### AEPD: consentimiento biométrico requiere alternativa real, no solo badge
+### AEPD: consentimiento biométrico requiere alternativa real sin penalización
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** La autoridad española refuerza requisitos de consentimiento válido para datos biométricos en el trabajo: debe haber alternativa genuina y sin penalización. Revisa políticas de consent si usas biometría en contexto laboral o B2B.
-- **Deja obsoleto:** No aplica directamente a tracking digital, pero invalida enfoque minimalista de 'consent by default' en biometría laboral.
+- **Implicacion:** En España, el consentimiento para acceso biométrico (badges/huella) debe ir acompañado de alternativa práctica no penalizada. Revisar políticas internas de acceso a herramientas de tracking si incluyen biometría; documentar alternativas de consentimiento.
+- **Deja obsoleto:** Modelos de consentimiento simplificado solo con badge/huella en contexto laboral español quedan insuficientes ante nueva guía AEPD.
 - **Enlace:** https://ppc.land/spains-data-watchdog-says-a-badge-alone-doesnt-rule-out-fingerprint-entry/
 
 ## Relevancia baja (4)
 
-### Post-quantum encryption: inventario de vendors, no acción inmediata
+### Inventario de encriptación post-cuántica en sitios web
 
 - **Fuente:** ObservePoint Blog · **Area:** QA
-- **Implicacion:** ObservePoint añade scanning de criptografía post-cuántica. Relevante solo si trabajas con infraestructura crítica o ya planificabas auditoria de vendors; no impacta implementación de GTM/GA4/pixels en 2024-2025.
+- **Implicacion:** Es una herramienta de auditoría técnica para mapear criptografía en infraestructura. No afecta directamente implementación de tracking ni consent mode; relevante solo si tu cliente requiere cumplimiento CISA/NSA en sectores críticos (defensa, infraestructura).
 - **Enlace:** https://www.observepoint.com/blog/nsa-post-quantum-advisory-pqc-scanning/
 
-### Litigio de galletas Munchkin por publicidad de lactancia
+### Litigio de galletas de lactancia: sin impacto en tracking
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Caso de derecho del consumidor en EE.UU. sin impacto directo en tracking o compliance DACH/UK. No requiere acción inmediata en implementaciones de GTM/GA4/consent.
+- **Implicacion:** Es un caso legal sobre publicidad de productos de consumo (galletas), no sobre tracking, consent o privacidad digital. No requiere acción.
 - **Enlace:** https://ppc.land/munchkin-loses-bid-to-end-lactation-cookie-suit-built-on-176-mother-trial/
 
-### IAB Australia: mercado publicitario creció 14%, CTV dominó video
+### Mercado australiano crece 14%; tendencias CTV y AI agents sin impacto GTM
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Dato regional de Australia sin impacto directo en DACH, España o UK. Monitorear solo si tu consultor atiende ese mercado específicamente.
+- **Implicacion:** Es datos de mercado general australiano sin cambios de plataforma o política que afecte DACH/España/UK. El mencionar 'audience measurement post-2027' es especulativo; monitorea IAB Australia si opera en AU.
 - **Enlace:** https://ppc.land/iab-australia-a-19-8bn-ad-market-grew-14-as-local-media-owners-lagged/
 
-### UE podría acreditar tech privacy en 5 años, pero sin cambios inmediatos
+### IAB Europa especula sobre incentivos regulatorios para tech privacy
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Es especulación sobre futuro regulatorio (5 años) sin obligaciones presentes. Mantener monitored pero no actúa hoy en DACH/ES/UK.
+- **Implicacion:** Especulación sobre posibles cambios regulatorios a 5 años. No es cambio real de política ni plataforma; sigue sin haber certidumbre sobre si la UE ofrecerá crédito regulatorio por adopción de privacy tech.
 - **Enlace:** https://ppc.land/eu-credit-for-privacy-tech-could-be-five-years-away-iab-europe-panel-warns/
