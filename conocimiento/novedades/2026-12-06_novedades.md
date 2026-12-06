@@ -5,7 +5,7 @@ fuentes_escaneadas: 5
 fuentes_caidas: 0
 novedades: 6
 relevancia_alta: 0
-tags: [GTM, consent/privacy, otros]
+tags: [GTM, Meta Pixel, consent/privacy, otros]
 ---
 
 # Novedades del sector — 2026-12-06
@@ -20,40 +20,40 @@ _Nada en esta categoria._
 
 ## Relevancia media (3)
 
-### Intrusion upon seclusion: nuevo vector legal en demandas de tracking
+### Tort de intrusión en privacidad: nuevo riesgo legal en tracking web
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Es un concepto legal (tort de privacidad) que está ganando tracción en litigios sobre tracking web y datos publicitarios. Monitorea precedentes en DACH/UK que afecten implementaciones de pixeles y consent mode.
+- **Implicacion:** Cambio legal en jurisdicciones comunes (UK, US): demandas por tracking pueden fundarse en tort de intrusión en privacidad, no solo GDPR/CCPA. Revisa documentación de consent y lawful basis en DACH/UK.
 - **Enlace:** https://ppc.land/intrusion-upon-seclusion/
 
-### IAB Europe TCF suma 900 casos de enforcement en 2026
+### IAB TCF alcanza 900 casos de enforcement en 2026; +1000 vendors
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** El marco TCF crece en adopción (1000+ vendors) pero intensifica auditorías y sanciones. Requiere revisión de implementación de consent mode y datos compartidos con vendors para evitar no-conformidad.
+- **Implicacion:** La expansión del TCF y escalada de enforcement refuerza la necesidad de implementaciones TCF robustas. Revisa tu stack de vendors (GTM, pixel, server-side) para asegurar cumplimiento: consentimiento explícito, purposes correctos, legitimacy claims.
 - **Enlace:** https://ppc.land/iab-europes-consent-framework-nears-900-enforcement-cases-in-2026/
 
 ### GTM expone país y región del visitante sin documentación oficial
 
 - **Fuente:** PPC Land · **Area:** GTM
-- **Implicacion:** Google Tag Manager incluye datos de geolocalización (país, región, DMA) en objetos accesibles, útil para segmentación pero sin garantía de permanencia. Documentar cualquier implementación que dependa de esto como técnica frágil.
+- **Implicacion:** Google Tag Manager incluye datos de geolocalización (país, región, DMA) accesibles en variables no documentadas. Úsalo para segmentación, pero no dependas de ello en lógica crítica porque puede cambiar sin aviso.
 - **Enlace:** https://ppc.land/google-tag-already-knows-each-visitors-country-and-leaves-it-on-the-page/
 
 ## Relevancia baja (3)
 
-### Meta demandada por patentes de click-fraud; Coca-Cola por SMS post opt-out
+### Meta demandada por patentes de click-fraud; IAB Europe suma 900 casos
 
-- **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Seguimiento de litigios que no afectan directamente implementaciones de tracking. Los casos de Coca-Cola refuerzan importancia de respetar opt-outs en comunicaciones, pero no introduce cambios de política o plataforma.
+- **Fuente:** PPC Land · **Area:** Meta Pixel
+- **Implicacion:** Seguimiento de litigios que pueden afectar tecnologías de detección de fraude en Meta Ads a largo plazo. No requiere acción inmediata en implementaciones actuales.
 - **Enlace:** https://ppc.land/meta-sued-over-click-fraud-patents-as-coca-cola-faces-a-suit-over-texts/
 
-### Estudio Wizaly: Pinterest atribuye 13x más conversiones que last-click
+### Estudio Wizaly: Pinterest atribuye 93% conversiones a view vs click
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Es un análisis de atribución de un vendor (Wizaly) sin datos públicos ni metodología verificable. No es un cambio de plataforma o política que afecte implementación de tracking.
+- **Implicacion:** Estudio no peer-reviewed sin metodología publicada sobre modelos de atribución de Pinterest. No cambia implementación de tracking ni políticas de plataforma; es marketing de Wizaly sin datos verificables.
 - **Enlace:** https://ppc.land/pinterest-paid-study-counts-13-times-more-conversions-than-last-click/
 
-### Google rebrand Insights Finder a YouTube Insights, beta de overlap paid/organic
+### Google rediseña Insights Finder como YouTube Insights
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Cambio cosmético de herramienta de análisis de YouTube para anunciantes. No afecta implementación de tracking ni consent: solo rebranding y nuevas métricas de solapamiento.
+- **Implicacion:** Cambio en la herramienta de análisis de YouTube para planificación de campañas. Revisar acceso si gestionas cuentas elegibles, pero no impacta implementación de tracking.
 - **Enlace:** https://ppc.land/google-turns-insights-finder-into-youtube-insights-for-advertisers/
