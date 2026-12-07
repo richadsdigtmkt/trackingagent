@@ -24,8 +24,8 @@ _Nada en esta categoria._
 
 ## Relevancia baja (1)
 
-### Amazon DVA+ aplica automaticamente Brand+ y Performance+
+### Amazon DVA+ aplica automáticamente Brand+ y Performance+ sin intervención
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Amazon automatiza mas el comportamiento de campanas en DVA+. Monitorea si afecta tracking de conversiones en tus cuentas, pero es cambio operacional de plataforma, no de implementacion de tracking.
+- **Implicacion:** Amazon está automatizando más decisiones en DVA+. Solo afecta si usas Amazon Ads; revisa si tus campañas necesitan cambiar a 'advanced mode' para mantener control táctico.
 - **Enlace:** https://ppc.land/amazons-dva-now-applies-its-brand-and-performance-tactics-on-its-own/
