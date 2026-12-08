@@ -3,41 +3,45 @@ tema: conversion tracking (GTM, GA4, Meta Pixel, server-side, consent/privacy)
 fecha: 2026-12-08
 fuentes_escaneadas: 5
 fuentes_caidas: 0
-novedades: 3
+novedades: 4
 relevancia_alta: 0
-tags: [GTM, QA, otros]
+tags: [GA4, GTM, QA, otros]
 ---
 
 # Novedades del sector — 2026-12-08
 
-- **Con novedades hoy:** ObservePoint Blog, PPC Land
-- **Leidas sin novedades (OK, sin publicaciones en la ventana):** Simo Ahava, David Vallejo (Thyngster), Google Analytics Blog
+- **Con novedades hoy:** ObservePoint Blog, Google Analytics Blog, PPC Land
+- **Leidas sin novedades (OK, sin publicaciones en la ventana):** Simo Ahava, David Vallejo (Thyngster)
 - **Caidas / no leidas (revisar URL si persiste):** ninguna
 
 ## Relevancia alta (0)
 
 _Nada en esta categoria._
 
-## Relevancia media (3)
+## Relevancia media (2)
 
-### 3 formas de verificar que tu data layer funciona correctamente
+### 3 formas de validar que la Data Layer funciona correctamente
 
 - **Fuente:** ObservePoint Blog · **Area:** QA
-- **Implicacion:** Útil para validar implementaciones de GTM y GA4; conviene conocer métodos de QA del data layer antes de auditorías. Aplica técnicas de debugging en navegador y herramientas de monitoreo.
+- **Implicacion:** Útil para QA y auditoría de implementaciones GTM. Conviene revisar si tus métodos de validación de data layer son robustos, especialmente antes de lanzar GA4 o server-side tracking.
 - **Enlace:** https://www.observepoint.com/blog/3-ways-to-check-your-data-layer-is-working/
-
-### Google Merchant Center: métricas de clics en Promotions migran a nuevo scorecard
-
-- **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Google reorganiza donde aparecen métricas de clics de promociones en Merchant Center (ahora en Analytics > Pricing). Revisa reportes de promociones para garantizar que atribuciones y comparativas históricas no se rompan; verifica si Google restata datos antiguos.
-- **Enlace:** https://ppc.land/merchant-centers-promotions-report-loses-sale-price-clicks-to-new-scorecard/
 
 ### GTM ahora cuenta visitas por botón atrás (cache restore)
 
 - **Fuente:** PPC Land · **Area:** GTM
-- **Implicacion:** GA4 registrará más pageviews en navegación hacia atrás sin intervención requerida. Revisar métricas de sesión/bounceRate si han subido anormalmente desde noviembre; evaluar si necesitas filtrar estos eventos.
+- **Implicacion:** GA4 registrará más pageviews en navegación hacia atrás sin acción manual. Revisa tus métricas de sesión y bounceRate para detectar inflación; considera si necesitas filtrar estos eventos en GA4 si no reflejan intención real de usuario.
 - **Enlace:** https://ppc.land/google-tag-manager-starts-counting-back-button-visits-it-used-to-miss/
 
-## Relevancia baja (0)
+## Relevancia baja (2)
 
-_Nada en esta categoria._
+### Ask Advisor en GA4: análisis conversacional con Gemini para 2026
+
+- **Fuente:** Google Analytics Blog · **Area:** GA4
+- **Implicacion:** Nueva feature de UI en GA4 que usa IA generativa para diagnosticar performance. Útil para clientes, pero no es cambio de implementación ni política que obligue a actuar.
+- **Enlace:** https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
+
+### Google Merchant Center reorganiza métricas de clics en Promotions
+
+- **Fuente:** PPC Land · **Area:** otros
+- **Implicacion:** Google reubica datos de clics de promociones a un nuevo scorecard en Analytics > Pricing. Verificar dashboards y reportes internos si usan estas métricas, pero no afecta tracking de conversión ni implementación técnica.
+- **Enlace:** https://ppc.land/merchant-centers-promotions-report-loses-sale-price-clicks-to-new-scorecard/
