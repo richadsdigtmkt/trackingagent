@@ -20,16 +20,16 @@ _Nada en esta categoria._
 
 ## Relevancia media (1)
 
-### Diseño de Data Layer: convenciones de estructura y nombres
+### Guía de diseño de Data Layer: estructura y convenciones de nombres
 
 - **Fuente:** ObservePoint Blog · **Area:** GTM
-- **Implicacion:** Guía de buenas prácticas para arquitectura de data layer en GTM. Conviene revisar si tus implementaciones siguen estándares consistentes, especialmente en proyectos nuevos o migraciones de GA3→GA4.
+- **Implicacion:** Contenido educativo sobre buenas prácticas de arquitectura de data layer para GTM. Útil para revisar estándares propios, pero no es cambio de plataforma que obligue a actuar inmediatamente.
 - **Enlace:** https://www.observepoint.com/blog/deciding-on-data-layer-design-structure-and-variable-naming-conventions/
 
 ## Relevancia baja (1)
 
-### Guía conceptual: Data Layer en Adobe Analytics
+### Guía de Data Layer para Adobe Analytics
 
 - **Fuente:** ObservePoint Blog · **Area:** QA
-- **Implicacion:** Contenido educativo sobre estructura de datos en Adobe Analytics. Útil para equipos que implementan AA, pero no es un cambio de plataforma ni política que requiera acción inmediata.
+- **Implicacion:** Contenido educativo sobre arquitectura de data layer en Adobe Analytics. Útil para revisar si tus implementaciones siguen best practices, pero no hay cambios de plataforma que obligue a actuar.
 - **Enlace:** https://www.observepoint.com/blog/adobe-analytics-data-layer/
