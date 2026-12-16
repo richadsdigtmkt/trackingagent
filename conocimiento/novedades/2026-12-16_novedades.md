@@ -5,7 +5,7 @@ fuentes_escaneadas: 5
 fuentes_caidas: 0
 novedades: 1
 relevancia_alta: 0
-tags: [GA4]
+tags: [GA4, Meta Pixel, server-side]
 ---
 
 # Novedades del sector — 2026-12-16
@@ -20,11 +20,11 @@ _Nada en esta categoria._
 
 ## Relevancia media (1)
 
-### Safari elimina evento unload; fetchLater() como alternativa para analytics
+### Safari elimina evento unload: afecta a analytics de fin de sesión
 
-- **Fuente:** PPC Land · **Area:** GA4
-- **Implicacion:** El evento unload que usaban scripts de analytics para enviar datos al abandonar página dejará de funcionar en Safari. Revisar implementaciones de GA4 y Meta Pixel que dependan de unload; evaluar migración a fetchLater() o sendBeacon(). Impacto gradual: cambio en preview, fecha de producción aún desconocida.
-- **Deja obsoleto:** Implementaciones de analytics que se basan exclusivamente en el evento unload para capturar datos de salida de página.
+- **Fuente:** PPC Land · **Area:** GA4, Meta Pixel, server-side
+- **Implicacion:** Los scripts de analytics que usan unload para enviar datos al cerrar pestaña dejarán de funcionar en Safari. Evalúa si tus implementaciones GA4/Meta Pixel dependen de unload y migra a fetchLater() o eventos beforeunload cuando esté disponible en versión estable.
+- **Deja obsoleto:** El patrón de analytics basado en unload event en Safari quedará obsoleto; requiere migración a fetchLater() o alternativas de envío deferred.
 - **Enlace:** https://ppc.land/apples-safari-preview-drops-the-unload-event-that-analytics-scripts-used/
 
 ## Relevancia baja (0)
