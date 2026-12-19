@@ -3,9 +3,9 @@ tema: conversion tracking (GTM, GA4, Meta Pixel, server-side, consent/privacy)
 fecha: 2026-12-19
 fuentes_escaneadas: 5
 fuentes_caidas: 0
-novedades: 3
+novedades: 4
 relevancia_alta: 0
-tags: [otros]
+tags: [consent/privacy, otros]
 ---
 
 # Novedades del sector — 2026-12-19
@@ -22,22 +22,28 @@ _Nada en esta categoria._
 
 _Nada en esta categoria._
 
-## Relevancia baja (3)
+## Relevancia baja (4)
 
-### Speechify refuerza control de clonación de voces tras presión regulatoria
+### AT&T multa por brechas de datos: implicaciones menores para tracking
+
+- **Fuente:** PPC Land · **Area:** consent/privacy
+- **Implicacion:** Caso regulatorio de telecom, no afecta directamente GTM/GA4/Meta Pixel. Relevante solo si trabajas con datos de telecom o tienes integraciones con APIs de operadores que requieran cumplimiento de consent/MFA.
+- **Enlace:** https://ppc.land/at-t-pays-43-states-59m-over-breaches-that-hit-nearly-every-wireless-user/
+
+### Speechify refuerza autenticación de clonación de voces tras presión regulatoria
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Cambio en política de un tercero (Speechify) sin impacto directo en infraestructura de tracking. Monitorear si afecta a audiencias sintéticas en campañas de audio/vídeo, pero no requiere acción inmediata en GTM, GA4 o consent mode.
+- **Implicacion:** No impacta directamente tracking, conversión o consent mode. Es una noticia de seguridad de terceros (Speechify) sin relación con GTM, GA4, Meta Pixel o server-side tracking.
 - **Enlace:** https://ppc.land/speechify-blocks-clones-of-1-622-officials-voices-after-senators-inquiry/
 
-### Amazon Ads API v1: cambio en límite de conversiones y ponderación
+### Amazon Ads API: cambio en gestión de conversiones (DVA+)
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Amazon Ads permite hasta 100 conversiones por campaña DVA+ con pesos 0-10 en API v1 (open beta). No afecta directamente GTM/GA4/Meta; relevante solo si usas Amazon como canal y automatizas con su API.
+- **Implicacion:** Amazon Ads migrará endpoints de conversiones a Ads API v1. Afecta solo si automatizas campañas Amazon; monitoriza el timeline de deprecación de endpoints antiguos.
 - **Enlace:** https://ppc.land/leave-a-conversion-off-the-list-and-amazons-api-drops-it-from-the-campaign/
 
-### Pinterest reporta caída de CPC post-navidad; datos inconsistentes por mercado
+### Pinterest reporta CPM 32% menor post-Navidad; datos inconsistentes por región
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Información sobre dinámicas de precios estacionales en Pinterest que puede informar planificación presupuestaria, pero sin cambios operacionales obligatorios en tracking o implementación técnica.
+- **Implicacion:** Información de rendimiento de Pinterest para planificación estacional de presupuestos. No requiere acción inmediata en implementación de tracking; útil como benchmark de mercado.
 - **Enlace:** https://ppc.land/pinterest-says-ads-cost-32-less-after-christmas-than-its-holiday-average/
