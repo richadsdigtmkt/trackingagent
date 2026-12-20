@@ -3,9 +3,9 @@ tema: conversion tracking (GTM, GA4, Meta Pixel, server-side, consent/privacy)
 fecha: 2026-12-20
 fuentes_escaneadas: 5
 fuentes_caidas: 0
-novedades: 3
+novedades: 2
 relevancia_alta: 0
-tags: [otros]
+tags: [consent/privacy, otros]
 ---
 
 # Novedades del sector — 2026-12-20
@@ -22,22 +22,16 @@ _Nada en esta categoria._
 
 _Nada en esta categoria._
 
-## Relevancia baja (3)
+## Relevancia baja (2)
 
-### AT&T multa por brechas de datos: implicaciones menores para tracking
+### AT&T multa por brechas de datos: implicaciones en consent y MFA
 
-- **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Es un caso de enforcement estatal sobre seguridad de datos de AT&T, no un cambio de política de plataforma que afecte GTM, GA4 o Meta Pixel. Relevante solo si trabajas con datos de operadores móviles en DACH/UK/España.
+- **Fuente:** PPC Land · **Area:** consent/privacy
+- **Implicacion:** Es un caso de enforcement estatal sobre data breaches, no un cambio de política de plataforma que afecte tracking. Monitorear solo si trabajas con ISPs o tienes clientes AT&T con requisitos de consent reforzado post-2034.
 - **Enlace:** https://ppc.land/at-t-pays-43-states-59m-over-breaches-that-hit-nearly-every-wireless-user/
 
-### Speechify refuerza control de clonación de voces tras presión regulatoria
+### Speechify refuerza control de clones de voz tras presión regulatoria
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Es una medida de Speechify (herramienta externa) sin impacto directo en infraestructuras de tracking GTM/GA4/Meta. Monitorear si regulaciones sobre síntesis de voz afectan consentimiento de audio en futuro.
+- **Implicacion:** No afecta directamente tracking/conversion. Relevante solo si usas síntesis de voz en creativas o UX; monitorea si regulaciones sobre contenido sintetizado impactan ads en DACH/UK.
 - **Enlace:** https://ppc.land/speechify-blocks-clones-of-1-622-officials-voices-after-senators-inquiry/
-
-### Amazon Ads API: cambio en gestión de conversiones (DVA+)
-
-- **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Amazon Ads permite hasta 100 definiciones de conversión ponderadas en DVA+ mediante Ads API v1 (beta). No afecta directamente GTM/GA4/Meta Pixel; relevante solo si gestiona campañas Amazon programáticamente.
-- **Enlace:** https://ppc.land/leave-a-conversion-off-the-list-and-amazons-api-drops-it-from-the-campaign/
