@@ -16,11 +16,11 @@ tags: [consent/privacy, otros]
 
 ## Relevancia alta (1)
 
-### Corte alemana: vendedores de cookies responsables por consentimiento faltante
+### Tribunal alemán: proveedores de cookies responsables de falta de consentimiento
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Cambio legal en Alemania: los proveedores de cookies (no solo publishers) pueden ser responsables de obtener consentimiento. Revisar contratos con vendors y asegurar que cada parte cumple TCF/GDPR; no se puede delegar consentimiento solo al publisher.
-- **Deja obsoleto:** El modelo de contrato donde el publisher asume toda responsabilidad de consentimiento y el vendor actúa sin control de este queda vulnerable legalmente.
+- **Implicacion:** En Alemania, los proveedores de cookies (no solo publishers) pueden ser declarados responsables legalmente por falta de consentimiento. Revisa contratos con vendors: si trasladan toda responsabilidad al publisher, pueden no ser válidos. Implementa consent mode verificando quién controla cada cookie.
+- **Deja obsoleto:** El modelo de 'consent es responsabilidad del publisher' deja de ser suficiente legalmente en DACH. Los contratos que empujan toda la responsabilidad al editor sin cláusulas de control compartido quedan cuestionados.
 - **Enlace:** https://ppc.land/cookie-vendors-can-answer-for-missing-consent-germanys-top-court-rules/
 
 ## Relevancia media (0)
@@ -29,20 +29,20 @@ _Nada en esta categoria._
 
 ## Relevancia baja (3)
 
-### Iniciativa de tracking de antisemitismo en redes (600M hispanohablantes)
+### AJC y CyberWell lanzan seguimiento de antisemitismo en redes
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Iniciativa de moderation/safety de plataformas. No impacta implementación de GTM, GA4, pixels o tracking técnico. Seguir monitoreo si afecta políticas de contenido en cuentas.
+- **Implicacion:** Iniciativa de moderación de contenido en plataformas sociales para hispanohablantes. No afecta a implementaciones de tracking, GTM, GA4 o Meta Pixel.
 - **Enlace:** https://ppc.land/ajc-and-cyberwell-point-antisemitism-tracking-at-600-million-spanish-speakers/
 
-### Rechazo judicial a demanda contra ATT de Apple; multa francesa sigue en apelación
+### Francia rechaza freno a App Tracking Transparency de Apple
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** No hay cambio operativo en ATT. La sentencia francesa reafirma que solo reguladores pueden forzar cambios; seguir implementando Consent Mode y server-side según lo establecido.
+- **Implicacion:** Decisión judicial que confirma que solo autoridades de competencia pueden modificar ATT; no afecta implementación técnica actual de tracking. Seguir como está; monitorear si hay cambios regulatorios posteriores.
 - **Enlace:** https://ppc.land/ad-groups-lose-eur700-000-a-day-bid-to-halt-apples-tracking-prompt/
 
-### Mozambique: menores de 18 años requieren consentimiento de datos
+### Mozambique: menores de 18 requieren consentimiento parental para datos
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Cambio regulatorio en Mozambique sin impacto directo en mercados DACH, España o UK. Monitorear solo si operáis en ese país; no requiere acción inmediata en las regiones objetivo.
+- **Implicacion:** Cambio regulatorio en Mozambique sin impacto directo en mercados DACH, España o UK. Monitorear solo si opera en ese territorio.
 - **Enlace:** https://ppc.land/mozambique-bill-treats-everyone-under-18-as-a-child-for-data-consent/
