@@ -20,22 +20,22 @@ _Nada en esta categoria._
 
 ## Relevancia media (1)
 
-### Sentencia Texas: Family Pairing de TikTok incumple ley de menores
+### Sentencia de Texas sobre Family Pairing de TikTok y datos hasheados
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Vigilar resoluciones judiciales en EEUU que afecten recolección de datos de menores en TikTok. No hay impacto inmediato en DACH/UK/España, pero prepárate para restricciones futuras en tracking de audiencia infantil si se replican sentencias.
+- **Implicacion:** Seguir evolución legal sobre tratamiento de datos de menores en TikTok. Revisar si clientes con campañas en TikTok necesitan ajustar targeting o consent ante posibles cambios normativos en EEUU que podrían extenderse a DACH/UK.
 - **Enlace:** https://ppc.land/a-parent-on-tiktok-can-be-anyone-a-texas-judge-says-that-breaks-the-law/
 
 ## Relevancia baja (2)
 
-### ASA rechaza anuncios de Arnott's por claridad de sabor en packaging
+### Regulador UK rechaza anuncios de snacks por visualización de envase
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Es un caso de regulación publicitaria general (ASA UK) sobre claridad de producto, no sobre tracking o consent. No afecta implementación de pixels, GTM o GA4.
+- **Implicacion:** Caso de enforcement de ASA sobre creatividad de anuncios (no tracking). Sin impacto en GTM, GA4, pixels o consent mode.
 - **Enlace:** https://ppc.land/blurred-pack-clear-flavour-uk-watchdog-bans-two-arnotts-shapes-ads/
 
 ### Analytics Debugger elimina licencias gratuitas y requiere €6/mes
 
 - **Fuente:** PPC Land · **Area:** QA
-- **Implicacion:** Herramienta de debugging de analytics pasa a modelo de pago. Afecta solo si usas Analytics Debugger; evalúa alternativas gratuitas (GA4 DebugView, Meta Events Manager nativo).
+- **Implicacion:** Una herramienta de testing de analytics (no plataforma oficial) cambió su modelo freemium. Evalúa si tu workflow depende de ella; hay alternativas gratuitas (Chrome DevTools, GA4 DebugView nativo).
 - **Enlace:** https://ppc.land/analytics-debugger-drops-free-app-licenses-and-its-founder-says-sorry/
