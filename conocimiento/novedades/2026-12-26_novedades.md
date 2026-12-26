@@ -24,14 +24,14 @@ _Nada en esta categoria._
 
 ## Relevancia baja (2)
 
-### Campo de dimensiones de creativo en Amazon Ads
+### Amazon Ads: campo 'Ad size' en reportes DVA+
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Información técnica sobre reportería de Amazon Ads (dimensiones de creativo en DVA+). No afecta implementación de tracking en DACH/España/UK ni cambia prácticas de GTM, GA4 o Meta Pixel.
+- **Implicacion:** Es una métrica de dimensiones creativas en Amazon Ads (DVA+). Útil para optimización de formatos, pero no afecta GTM, GA4, Meta Pixel ni consent mode.
 - **Enlace:** https://ppc.land/ad-size/
 
-### YouGov: plataforma de research y datos de audiencia para marketers
+### YouGov: plataforma de research y datos de audiencia
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** YouGov es una fuente de datos de terceros para research y brand tracking, no un cambio en tracking/consent/GTM. Revisar solo si necesitas proveedores alternativos de audience data o estudios de mercado DACH/Spain/UK.
+- **Implicacion:** YouGov es una fuente de datos de terceros para research y brand tracking, no un cambio de plataforma de tracking. Revisar si es relevante para estrategia de audience insights del cliente.
 - **Enlace:** https://ppc.land/yougov/
