@@ -24,8 +24,8 @@ _Nada en esta categoria._
 
 ## Relevancia baja (1)
 
-### Attention Rate: métrica de visibilidad real vs. impresiones
+### Attention Rate: métrica de visibilidad visual de anuncios
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Es una métrica emergente de calidad de anuncios (eye tracking/ML), no un cambio de plataforma. Útil para contexto pero no obliga cambios en GTM, GA4 o tracking server-side.
+- **Implicacion:** Es una métrica emergente de calidad de impresión (eye-tracking), no un cambio en plataformas de tracking. Útil para optimizar creativo y placement, pero no afecta implementación de GTM, GA4, Pixel o consent mode.
 - **Enlace:** https://ppc.land/attention-rate/
