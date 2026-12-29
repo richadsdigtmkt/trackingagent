@@ -5,7 +5,7 @@ fuentes_escaneadas: 5
 fuentes_caidas: 0
 novedades: 3
 relevancia_alta: 0
-tags: [consent/privacy, otros]
+tags: [otros, server-side]
 ---
 
 # Novedades del sector — 2026-12-29
@@ -20,22 +20,22 @@ _Nada en esta categoria._
 
 ## Relevancia media (1)
 
-### Clean room analytics: alternativa post-cookie para medir cross-company
+### Clean room analytics: alternativa privacy-first para análisis multi-fuente
 
-- **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Solución emergente para medir performance en ausencia de cookies de terceros; relevante si trabajas con clientes que necesitan atribución multi-partner. Evaluar si aplica a casos específicos de Media Mix o modelos de conversión complejos.
+- **Fuente:** PPC Land · **Area:** server-side
+- **Implicacion:** Modelo emergente para medir eficiencia de campañas sin exponer datos individuales entre anunciante y plataforma. Relevante si trabajas con clientes que necesitan análisis cruzado (ej. offline + online) cumpliendo GDPR/LGPD; evalúa si sustituye o complementa tu server-side actual.
 - **Enlace:** https://ppc.land/clean-room-analytics/
 
 ## Relevancia baja (2)
 
-### Conversion date vs click date: conceptos básicos en reporting
+### Distinción entre fecha de conversión vs. fecha de click/impresión
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Es un recordatorio sobre la diferencia entre fecha de conversión y fecha de clic en reports. No es un cambio de plataforma ni nueva política, solo clarificación conceptual.
+- **Implicacion:** Recordatorio conceptual sobre cómo reportar conversiones en plataformas de ads. No requiere acción inmediata a menos que haya confusión en atribución actual.
 - **Enlace:** https://ppc.land/conversion-date/
 
 ### Server-side rendering: arquitectura web, no cambio de tracking
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Es un concepto técnico de arquitectura web (SSR vs. CSR) que mejora SEO y velocidad, pero no es un cambio de política de tracking ni obsoleta prácticas GTM/GA4/consent actuales. Relevante solo si el cliente migra a SSR y necesita revisar timing de píxeles.
+- **Implicacion:** Es un concepto de arquitectura web (SSR vs. CSR) que afecta indirectamente a tracking si no se implementa GTM/píxeles correctamente en entorno SSR. No es un cambio de plataforma ni política que obligue a actuar.
 - **Enlace:** https://ppc.land/server-side-rendering/
