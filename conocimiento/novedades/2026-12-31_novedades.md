@@ -3,9 +3,9 @@ tema: conversion tracking (GTM, GA4, Meta Pixel, server-side, consent/privacy)
 fecha: 2026-12-31
 fuentes_escaneadas: 5
 fuentes_caidas: 0
-novedades: 4
+novedades: 2
 relevancia_alta: 0
-tags: [Meta Pixel, consent/privacy, otros]
+tags: [Meta Pixel, otros]
 ---
 
 # Novedades del sector — 2026-12-31
@@ -20,28 +20,16 @@ _Nada en esta categoria._
 
 ## Relevancia media (1)
 
-### Advanced Matching automático: lectura de datos en página
+### Advanced Matching automático: captura de emails/teléfonos en pixel
 
 - **Fuente:** PPC Land · **Area:** Meta Pixel
-- **Implicacion:** Meta Pixel puede hashear automáticamente emails/teléfonos detectados en formularios. Revisar consentimiento (CMP) y validar que coincida con declaraciones de privacidad en DACH/España/UK; ajustar Consent Mode si es necesario.
+- **Implicacion:** Conviene revisar si está activado en Meta Pixel y auditar consentimiento: la captura automática de PII requiere consentimiento explícito en DACH/GDPR. Evaluar si tu implementación cumple con consentimiento previo antes del hashing.
 - **Enlace:** https://ppc.land/automated-advanced-matching/
 
-## Relevancia baja (3)
+## Relevancia baja (1)
 
-### ChatGPT permite renombrar perfiles empresariales cada 60 días
+### ChatGPT permite renombrar perfiles empresariales (1 vez/60 días)
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Cambio UX menor en ChatGPT Business. No afecta a tracking, GTM, GA4, Meta Pixel ni consent mode en clientes DACH/España/UK.
+- **Implicacion:** Cambio administrativo menor en plataforma de IA. No afecta tracking, conversión ni recolección de datos en DACH/España/UK.
 - **Enlace:** https://ppc.land/businesses-can-now-rename-themselves-in-chatgpt-once-every-60-days/
-
-### POPIA: ley de protección de datos de Sudáfrica
-
-- **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Afecta solo si trabajas con audiencias en Sudáfrica. No impacta DACH, España ni UK. Monitorear si tu cliente tiene operaciones allá, pero no requiere acción inmediata.
-- **Enlace:** https://ppc.land/popia/
-
-### Voiceprint: biometría de voz en publicidad (artículo educativo)
-
-- **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Contenido informativo sobre reconocimiento de voz como tecnología de targeting/identificación. No representa cambio de plataforma ni política que afecte implementación actual de GTM, GA4 o consent mode.
-- **Enlace:** https://ppc.land/voiceprint/
