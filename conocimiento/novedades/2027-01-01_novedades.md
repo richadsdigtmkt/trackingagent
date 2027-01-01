@@ -20,22 +20,22 @@ _Nada en esta categoria._
 
 ## Relevancia media (1)
 
-### Article III Standing: nueva defensa legal en casos de tracking web
+### Article III Standing: defensa legal en litigios de tracking web
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Conocer que los demandantes en casos de tracking deben probar daño real reduce riesgo de litigios infundados, pero no cambia obligaciones técnicas de compliance. Monitorea evolución de jurisprudencia en DACH/UK.
+- **Implicacion:** Entender que los demandantes en casos de tracking deben probar daño real (injury) ante cortes federales estadounidenses. Relevante si trabajas clientes US o estrategias globales afectadas por jurisprudencia US.
 - **Enlace:** https://ppc.land/article-iii-standing/
 
 ## Relevancia baja (2)
 
-### Express informed consent: definición legal US
+### Express informed consent: definición legal US y disputas judiciales
 
 - **Fuente:** PPC Land · **Area:** consent/privacy
-- **Implicacion:** Contenido educativo sobre terminología legal estadounidense de consentimiento. No impacta implementación de tracking en mercados DACH/España/UK donde rige GDPR/EDPB.
+- **Implicacion:** Contenido educativo sobre derecho de consentimiento en EE.UU. (no afecta directamente DACH/España/UK). Útil para contexto general pero no requiere cambios operativos inmediatos.
 - **Enlace:** https://ppc.land/express-informed-consent/
 
-### Viewport: concepto técnico de navegador, sin cambios en tracking
+### Viewport: concepto técnico de visualización web
 
 - **Fuente:** PPC Land · **Area:** otros
-- **Implicacion:** Es un artículo educativo sobre cómo los navegadores renderizan contenido. No implica cambios en GTM, GA4, Meta Pixel ni consent mode que requieran acción inmediata.
+- **Implicacion:** Contenido educativo sobre cómo los navegadores renderizan viewport en dispositivos. No es un cambio de plataforma ni política que requiera acción inmediata.
 - **Enlace:** https://ppc.land/viewport/
